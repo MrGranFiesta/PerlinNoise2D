@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1fba43609bd22b341b2531b6faeb3206
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - prefab_plains: {fileID: 8754324993116475201, guid: 2d610c6797c8fb9438e95b51fad921f1, type: 3}
+  - prefab_forest: {fileID: 1500279421906648529, guid: aba8d851133083f47a5ec46bd6f20b66, type: 3}
+  - prefab_hills: {fileID: 9136722928762852159, guid: dc817dadaf462dd43b0c52c6f0d3dfbc, type: 3}
+  - prefab_mountains: {fileID: 6040315625334665901, guid: 22bf9b2098a3a9d40acccce17b4ac112, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
